@@ -12,7 +12,7 @@
 
 ---
 
-## 🚀 Overview
+## Overview
 
 **Smart.ly** takes the hassle out of end-of-semester course evaluations at the Ghana Communication Technology University (GCTU). 
 
@@ -20,18 +20,18 @@ Designed to seamlessly integrate with the GCTU SIP portal, Smart.ly provides a s
 
 ---
 
-## ✨ Features
+## Features
 
-- 🎯 **Intelligent Form Filling:** Automatically fills out standard and custom radio-button evaluation grids based on your preferred tier.
-- 🧠 **Smart Fallbacks:** Dynamically handles unexpected or edge-case questions (like percentage-based grids) without breaking.
-- 🎨 **Premium UI/UX:** A stunning, modern Chrome Extension popup built with React and Tailwind CSS, featuring beautiful micro-animations, customizable dark/light modes, and hover effects.
-- 🤖 **Floating Web Assistant:** An interactive, animated floating widget on the portal page that keeps you informed of the automation status (Happy/Sad states).
-- 🎉 **Celebratory Feedback:** Built-in lightweight confetti and satisfying sound effects for a premium user experience when forms are completed.
-- 🛡️ **Privacy First:** 100% local automation. No telemetry, no external servers, and no tracking.
+- **Intelligent Form Filling:** Automatically fills out standard and custom radio-button evaluation grids based on your preferred tier.
+- **Smart Fallbacks:** Dynamically handles unexpected or edge-case questions (like percentage-based grids) without breaking.
+- **Premium UI/UX:** A stunning, modern Chrome Extension popup built with React and Tailwind CSS, featuring beautiful micro-animations, customizable dark/light modes, and hover effects.
+- **Floating Web Assistant:** An interactive, animated floating widget on the portal page that keeps you informed of the automation status (Happy/Sad states).
+- **Celebratory Feedback:** Built-in lightweight confetti and satisfying sound effects for a premium user experience when forms are completed.
+- **Privacy First:** 100% local automation. No telemetry, no external servers, and no tracking.
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 *(Screenshots to be added here prior to Chrome Web Store publication)*
 
@@ -41,7 +41,7 @@ Designed to seamlessly integrate with the GCTU SIP portal, Smart.ly provides a s
 
 ---
 
-## 📦 Installation
+## Installation
 
 Since Smart.ly is currently in beta/open-source release, you can install it manually by loading it into Chrome as an "Unpacked Extension".
 
@@ -54,7 +54,7 @@ Since Smart.ly is currently in beta/open-source release, you can install it manu
 
 ---
 
-## 💻 How to Use
+## How to Use
 
 1. Log into your **GCTU Student Portal**.
 2. Navigate to the **Course Evaluation** section (List View).
@@ -68,14 +68,14 @@ For a more detailed, non-technical walkthrough, check out the [User Guide (GUIDE
 
 ---
 
-## 🛠️ Requirements & Compatibility
+## Requirements & Compatibility
 
 - **Browser:** Google Chrome (Version 88 or newer), Microsoft Edge, or Brave.
 - **Platform:** Designed specifically for the Ghana Communication Technology University (GCTU) SIP Portal. 
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 /
@@ -90,21 +90,21 @@ For a more detailed, non-technical walkthrough, check out the [User Guide (GUIDE
 
 ---
 
-## 🔒 Privacy Statement
+## Privacy Statement
 
 **Smart.ly does not collect, store, or transmit any of your personal data.** 
 The extension operates entirely locally within your browser. It only reads the DOM of the GCTU portal to identify course names, lecturer names, and form fields to automate the clicking process. 
 
 ---
 
-## ⚠️ Known Limitations
+## Known Limitations
 
 - **Portal Specificity:** Smart.ly relies on the exact DOM structure of the GCTU portal as of late 2026. If the university significantly updates the portal UI, the extension may require an update.
 - **Manual Submission:** By design, Smart.ly will fill the forms but will *not* click the final Submit button. This ensures you always have a chance to review the evaluation.
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions, issues, and feature requests are welcome! 
 Feel free to check the [issues page](https://github.com/your-username/smartly/issues) if you want to contribute. 
@@ -117,7 +117,7 @@ Feel free to check the [issues page](https://github.com/your-username/smartly/is
 
 ---
 
-## 📝 License
+## License
 
 Distributed under the **MIT License**. See `LICENSE` for more information.
 

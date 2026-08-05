@@ -4,7 +4,7 @@ Welcome to the **Smart.ly User Guide**! This guide will walk you through everyth
 
 ---
 
-## 📖 Introduction
+## Introduction
 
 **What is Smart.ly?**
 Smart.ly is a browser extension created specifically for students at the Ghana Communication Technology University (GCTU). 
@@ -17,7 +17,7 @@ Smart.ly only clicks the radio buttons on the form. It **never** clicks the fina
 
 ---
 
-## 📦 Installation
+## Installation
 
 Currently, Smart.ly is installed directly from its source files as an "Unpacked Extension". Here is how to install it in Google Chrome or Microsoft Edge.
 
@@ -33,13 +33,13 @@ Currently, Smart.ly is installed directly from its source files as an "Unpacked 
 
 ---
 
-## 🛠️ Using Smart.ly
+## Using Smart.ly
 
 ### Step 1: Open the GCTU Portal
 Log into your GCTU student portal and navigate to the **Course Evaluation** page where all your courses are listed.
 
 ### Step 2: Open the Smart.ly Dashboard
-Click the Smart.ly icon in your Chrome toolbar (it looks like a graduation cap or smiley face). The Smart.ly dashboard will open.
+Click the Smart.ly icon in your Chrome toolbar. The Smart.ly dashboard will open.
 
 ### Step 3: Choose Your Ratings
 In the dashboard, you will see a list of all your courses and lecturers. 
@@ -58,19 +58,19 @@ In the dashboard, you will see a list of all your courses and lecturers.
 
 ---
 
-## 🤖 The Floating Assistant
+## The Floating Assistant
 
 When you are on the GCTU portal, you will notice a small, floating Smart.ly widget in the bottom right corner of your screen. This widget helps you understand what the extension is doing.
 
-### 😊 Happy State
+### Happy State
 If you are on an active evaluation form, the assistant will show a happy smiley face. This means Smart.ly is active, reading the form, and ready to automate it!
 
-### 😔 Sad State
+### Sad State
 If you are on any other page on the portal (like your transcript or home page), the assistant will show a sad face. This means Smart.ly is asleep, because there are no evaluation forms on the page to fill out.
 
 ---
 
-## 🔒 Permissions and Privacy
+## Permissions and Privacy
 
 Your privacy is the most important part of Smart.ly.
 
@@ -80,7 +80,7 @@ Your privacy is the most important part of Smart.ly.
 
 ---
 
-## ❓ FAQ & Troubleshooting
+## FAQ & Troubleshooting
 
 ### **I opened the Smart.ly popup, but it says "Lost, are we?"**
 Smart.ly only works when you are on the GCTU Course Evaluation page. If you are on Google, YouTube, or the portal homepage, it will show this error. Click the button in the popup to navigate to the correct page.
@@ -93,7 +93,7 @@ Some browsers block audio from playing automatically. If you don't hear a sound,
 
 ---
 
-## 🔄 Updating and Uninstalling
+## Updating and Uninstalling
 
 ### Updating
 If a new version of Smart.ly is released:
@@ -109,6 +109,6 @@ If you no longer need Smart.ly:
 
 ---
 
-## 💬 Support
+## Support
 
 If you encounter a bug, an evaluation form that doesn't fill correctly, or just have a suggestion, please open an issue on the [Smart.ly GitHub Page](https://github.com/your-username/smartly/issues). Include a screenshot of the problem if possible!
