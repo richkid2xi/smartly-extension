@@ -38,6 +38,7 @@ Designed to seamlessly integrate with the GCTU SIP portal, Smart.ly provides a s
 - **Popup Dashboard:** `screenshots/popup.png`
 - **Happy Assistant State:** `screenshots/happy-assistant.png`
 - **In-Action Form Filling:** `screenshots/action.png`
+- **Confetti-Clicking-Animation:** `screenshots/happy-assistant-confetti.png`
 
 ---
 
